@@ -3,11 +3,163 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="refresh" content="0; url=privacy.html" />
-  <link rel="canonical" href="privacy.html" />
-  <title>notAbush</title>
+  <title>notAbush — Find a clean, open public restroom fast</title>
+  <meta name="description" content="notAbush finds a clean, open public restroom fast — built for road trips and big cities. Because nobody should have to settle for a bush. Coming soon to Google Play." />
+  <meta name="theme-color" content="#FFF1C4" />
+  <meta property="og:title" content="notAbush — Stop playing restroom roulette." />
+  <meta property="og:description" content="Find a clean, open public restroom fast — built for road trips and big cities." />
+  <meta property="og:image" content="assets/icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preload" href="assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/fonts/Nunito.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/hero-13-go-verified.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <p><a href="privacy.html">notAbush privacy policy</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="notAbush home">
+        <img src="assets/icon-192.png" width="44" height="44" alt="" />
+        <span class="word">not<span class="a">A</span>bush</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#road-trips">Road trips</a>
+        <a href="#big-cities">Big cities</a>
+        <a href="#ratings">Ratings</a>
+      </nav>
+      <a class="btn btn-sm" href="https://play.google.com/apps/testing/com.notabush.app" rel="noopener">Join the Beta</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill-status"><span class="dot" aria-hidden="true"></span>Coming soon to Google Play</p>
+          <h1>Stop playing restroom <span class="red">roulette.</span></h1>
+          <p class="lead">Find a clean, open public restroom fast — built for road trips and big cities.</p>
+          <div class="cta-row">
+            <a class="btn btn-lg" href="https://play.google.com/apps/testing/com.notabush.app" rel="noopener">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l9.3-9.7zm10.4 8.6 2.6-2.7-11-6.2a1.4 1.4 0 0 0-1-.2zM4.6 22.2a1.4 1.4 0 0 0 1-.2l11-6.2-2.6-2.7zM20.2 10.7l-2.6-1.5-2.8 2.8 2.8 2.8 2.6-1.5a1.5 1.5 0 0 0 0-2.6z"/></svg>
+              Join the Android Beta
+            </a>
+          </div>
+          <p class="cta-note">Free · Zero ads · No login wall</p>
+          <p class="tagline">“Because nobody should have to settle for a bush.”</p>
+        </div>
+        <div class="hero-phone">
+          <div class="phone">
+            <div class="screen">
+              <img src="assets/hero-13-go-verified.webp" width="600" height="1067" alt="notAbush map of Midtown Manhattan with a big red Go NOW button pointing to Partner Cafe, 110 ft away, and a list of nearby restrooms with open hours." fetchpriority="high" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Road trips -->
+    <section class="feature" id="road-trips">
+      <div class="wrap feature-grid reverse">
+        <div class="feature-copy">
+          <p class="kicker kicker-teal">Built for road trips</p>
+          <h2>Never sweat the next <span class="red">exit.</span></h2>
+          <ul class="checks">
+            <li><span class="ico ico-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21 9 3M19 21 15 3M12 5v3M12 11v3M12 17v3"/></svg></span><div><strong>Ahead, on your side</strong><p>Places ahead in your direction of travel on your side of the road come first.</p></div></li>
+            <li><span class="ico ico-red" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></span><div><strong>Multi-stop road-trip planner</strong><p>Pick a stop about every 1–5 hours and get restrooms along the way to your destination.</p></div></li>
+            <li><span class="ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6.5 12.5a9 9 0 0 1 11 0M10 16a4 4 0 0 1 4 0"/><circle cx="12" cy="19.5" r="1.3" class="fill"/><path d="M3 3l18 18"/></svg></span><div><strong>Offline maps</strong><p>Save maps ahead of time for when highway signal drops.</p></div></li>
+            <li><span class="ico ico-char" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16v-4l2-5h12l2 5v4"/><path d="M3 16h18v3H3z"/><circle cx="7" cy="19" r="1.2" class="fill"/><circle cx="17" cy="19" r="1.2" class="fill"/></svg></span><div><strong>Android Auto support</strong><p>Find your next restroom stop from your car’s display.</p></div></li>
+          </ul>
+        </div>
+        <div class="feature-phone">
+          <div class="phone">
+            <div class="screen">
+              <img src="assets/trip-clean.webp" width="600" height="1132" alt="notAbush Road trip screen for a trip to Boston, with stop-interval options and Stop 1 at a Citgo about 1 hour 45 minutes in." loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Big cities -->
+    <section class="feature alt" id="big-cities">
+      <div class="wrap feature-grid">
+        <div class="feature-copy">
+          <p class="kicker kicker-red">Built for big cities</p>
+          <h2>The closest clean spot, <span class="red">fast.</span></h2>
+          <ul class="checks">
+            <li><span class="ico ico-red" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><div><strong>Closest clean, open spot in 2 taps</strong><p>Tap <em>Nearest restroom now</em> and go — walking directions open right away.</p></div></li>
+            <li><span class="ico ico-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h16M4 4l16 16"/></svg></span><div><strong>No buying a $7 coffee for a code</strong><p>Find public restrooms, plus gas stations, stores, cafés and more.</p></div></li>
+            <li><span class="ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span><div><strong>Members-only spots clearly labeled</strong><p>See Free or customers-only tags before you head over.</p></div></li>
+          </ul>
+        </div>
+        <div class="feature-phone">
+          <div class="phone">
+            <div class="screen">
+              <img src="assets/city-08-tags.webp" width="600" height="1067" alt="notAbush city map with numbered pins and a red Nearest restroom now button, with nearby places listed below showing open hours, Free tags and star ratings." loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Ratings -->
+    <section class="feature" id="ratings">
+      <div class="wrap feature-grid reverse">
+        <div class="feature-copy">
+          <p class="kicker kicker-green">Real ratings, no dead pins</p>
+          <h2>Know it’s clean <span class="red">before</span> you go.</h2>
+          <ul class="checks">
+            <li><span class="ico ico-red" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L12 17.4l-5.6 3 1.1-6.3L3 9.7l6.2-.9z"/></svg></span><div><strong>Cleanliness, supplies and smell ratings</strong><p>Real 1–5 star ratings from people who’ve been there.</p></div></li>
+            <li><span class="ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9"/></svg></span><div><strong>Two-step verified closed-place checks</strong><p>Closed spots get checked before they can send you to a dead pin.</p></div></li>
+            <li><span class="ico ico-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></span><div><strong>Zero ads. Zero login wall.</strong><p>Guest-first — open the app and start finding restrooms.</p></div></li>
+          </ul>
+        </div>
+        <div class="feature-phone">
+          <div class="phone">
+            <div class="screen">
+              <img src="assets/ratings-clean.webp" width="600" height="1067" alt="notAbush place details for Lobby Cafe showing 4.3 stars from 6 reviews and rating bars for Cleanliness 4.5, Supplies 4.0 and Smell 4.5." loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <img src="assets/icon-192.png" width="88" height="88" alt="" loading="lazy" />
+        <h2>Never settle for a bush.</h2>
+        <p>Join the Android closed beta and be first to try notAbush.</p>
+        <a class="btn btn-lg" href="https://play.google.com/apps/testing/com.notabush.app" rel="noopener">Join Android Closed Beta</a>
+        <p class="cta-note light">Coming soon to Google Play</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/icon-192.png" width="48" height="48" alt="" loading="lazy" />
+          <span class="word">not<span class="a">A</span>bush</span>
+        </a>
+        <p class="footer-tag">Because nobody should have to settle for a bush.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:notabush.app@gmail.com">notabush.app@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/notabushapp/" rel="noopener">Instagram @notabushapp</a></li>
+      </ul>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 notAbush · Map data © OpenStreetMap contributors</p>
+    </div>
+  </footer>
 </body>
 </html>
